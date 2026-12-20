@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Concession</title>
+    <meta name="description" content="Simulation de business automobile : du petit garage d'occasion au constructeur." />
+    <meta name="theme-color" content="#0d141c" />
+    <link rel="icon" href="/concession-auto/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/concession-auto/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/concession-auto/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Concession" />
+    <style>
+      html, body { background: #0d141c; margin: 0; }
+      .boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #e6ecf3; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .boot img { border-radius: 20px; box-shadow: 0 18px 50px rgba(0, 0, 0, .45); animation: boot-in .6s cubic-bezier(.2, .9, .2, 1) both; }
+      .boot-name { margin-top: 14px; font-size: 22px; font-weight: 700; letter-spacing: -.01em; }
+      .boot-sub { font-size: 13px; color: #8d9bad; }
+      .boot-bar { display: block; width: 120px; height: 3px; margin-top: 18px; border-radius: 3px; background: #243142; overflow: hidden; }
+      .boot-bar b { display: block; width: 40%; height: 100%; background: #3e6ae1; border-radius: 3px; animation: boot-bar 1.1s ease-in-out infinite; }
+      @keyframes boot-in { from { transform: translateY(10px) scale(.92); opacity: 0; } }
+      @keyframes boot-bar { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+      @media (prefers-reduced-motion: reduce) { .boot img, .boot-bar b { animation: none; } }
+    </style>
+    <script type="module" crossorigin src="/concession-auto/assets/index-C1jBQPv9.js"></script>
+    <link rel="stylesheet" crossorigin href="/concession-auto/assets/index-DVZlypv8.css">
+  </head>
+  <body>
+    <div id="root"><div class="boot" role="status" aria-label="Chargement de Concession"><img src="/concession-auto/icon.svg" width="88" height="88" alt="" /><div class="boot-name">Concession</div><div class="boot-sub">Du garage d'occasion au constructeur</div><i class="boot-bar"><b></b></i></div></div>
+    <noscript>Concession a besoin de JavaScript pour fonctionner.</noscript>
+  </body>
+</html>
